@@ -1,0 +1,40 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ─── React Flow overrides ─── */
+:root {
+  --xy-background-color: #0d0f14;
+  --xy-node-background-color: #1a1f2e;
+  --xy-node-border-color: #252b3b;
+  --xy-edge-stroke: #4f8ef7;
+  --xy-edge-stroke-width: 2;
+  --xy-attribution-background-color: transparent;
+}
+
+.react-flow__attribution { display: none; }
+.react-flow__edge-path { stroke: #4f8ef7; stroke-width: 2; }
+.react-flow__arrowhead path { fill: #4f8ef7; }
+.react-flow__handle { cursor: crosshair; }
+.react-flow__controls-button {
+  background: #1a1f2e !important;
+  border-color: #252b3b !important;
+  color: #6b7280 !important;
+  fill: #6b7280 !important;
+}
+.react-flow__controls-button:hover {
+  background: #252b3b !important;
+  color: #e2e8f0 !important;
+  fill: #e2e8f0 !important;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #141720; }
+::-webkit-scrollbar-thumb { background: #252b3b; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #4f8ef7; }
+
+/* ─── Selection ─── */
+::selection { background: #4f8ef730; color: #e2e8f0; }
